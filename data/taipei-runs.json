@@ -1,55 +1,10 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-11-23",
   "sources": [
     "https://www.sportsnet.org.tw/schedule.php",
     "https://irunner.biji.co/list"
   ],
   "events": [
-    {
-      "id": "irunner-2026JujutsuKaisenRUN3",
-      "name": "咒術迴戰 懷玉玉折 最強路跑（新北場）",
-      "date": "2026-11-08",
-      "city": "新北市",
-      "venue": "新北微風運河園區",
-      "url": "https://irunner.biji.co/2026JujutsuKaisenRUN3",
-      "source": "irunner",
-      "regStart": "2026-08-01T09:00",
-      "regEnd": "2026-08-14T23:59"
-    },
-    {
-      "id": "irunner-2026-2mofrun03k",
-      "name": "財政部115年統一發票盃路跑臺北場-休閒組(3km)",
-      "date": "2026-11-08",
-      "city": "臺北市",
-      "venue": "大佳河濱公園",
-      "url": "https://irunner.biji.co/2026-2mofrun03k",
-      "source": "irunner",
-      "regStart": "2026-07-21T17:00",
-      "regEnd": "2026-10-31T23:59",
-      "note": "已額滿"
-    },
-    {
-      "id": "irunner-2026-2mofrun10k-21k",
-      "name": "財政部115年統一發票盃路跑臺北場-競賽組半馬(21km)/挑戰組(10km)",
-      "date": "2026-11-08",
-      "city": "臺北市",
-      "venue": "總統府前凱達格蘭大道、大佳河濱公園",
-      "url": "https://irunner.biji.co/2026-2mofrun10k-21k",
-      "source": "irunner",
-      "regStart": "2026-07-21T17:00",
-      "regEnd": "2026-08-20T12:00"
-    },
-    {
-      "id": "irunner-2026_Norns_Maltese",
-      "name": "2026《Norns X 線條小狗》主題路跑活動",
-      "date": "2026-11-08",
-      "city": "新北市",
-      "venue": "大都會公園 水漾啵啵廣場",
-      "url": "https://irunner.biji.co/2026_Norns_Maltese",
-      "source": "irunner",
-      "regStart": "2026-06-05T12:00",
-      "regEnd": "2026-07-05T23:59"
-    },
     {
       "id": "sportsnet-20261122",
       "name": "2026 NS RUN 南山人壽半程馬拉松",
