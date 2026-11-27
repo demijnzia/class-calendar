@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-27",
   "sources": [
     "https://www.sportsnet.org.tw/schedule.php",
     "https://irunner.biji.co/list"
@@ -111,6 +111,18 @@
       "regStart": "2026-09-04T12:00",
       "regEnd": "2026-11-20T23:59",
       "note": "報名頁顯示11/20截止，簡章寫10/31，以報名頁為準"
+    },
+    {
+      "id": "irunner-2027EMBA",
+      "name": "2027年臺灣大學EMBA第十五屆校園馬拉松接力賽",
+      "date": "2027-02-21",
+      "city": "臺北市",
+      "venue": "臺灣大學校總區田徑場及校園",
+      "url": "https://irunner.biji.co/2027EMBA",
+      "source": "irunner",
+      "regStart": "2026-11-26T11:00",
+      "regEnd": "2027-01-22T23:59",
+      "note": "僅限臺大EMBA在校生、管理學院教職員工及校友（以班／年級組隊接力）"
     },
     {
       "id": "sportsnet-20270307",
