@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "sources": [
     "https://www.sportsnet.org.tw/schedule.php",
     "https://irunner.biji.co/list"
@@ -169,6 +169,18 @@
       "regStart": null,
       "regEnd": "2027-02-25T17:00",
       "note": "報名截止 2027/2/25 17:00（路協線上報名頁，已開放報名）；開始日期未確認：新聞摘要稱「10日」開放，月份未註明，主辦網站無法讀取"
+    },
+    {
+      "id": "irunner-2027ONEPIECERUN-TPE",
+      "name": "2027航海王 ONE PIECE RUN -艾爾帕布冒險篇 (新北場)",
+      "date": "2027-05-08",
+      "city": "新北市",
+      "venue": "新北市三重大都會公園(水漾啵啵廣場)",
+      "url": "https://irunner.biji.co/2027ONEPIECERUN-TPE",
+      "source": "irunner",
+      "regStart": "2026-12-11T12:00",
+      "regEnd": "2027-02-12T23:59",
+      "note": "或額滿為止"
     },
     {
       "id": "sportsnet-20270509",
