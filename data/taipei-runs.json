@@ -1,22 +1,10 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "sources": [
     "https://www.sportsnet.org.tw/schedule.php",
     "https://irunner.biji.co/list"
   ],
   "events": [
-    {
-      "id": "sportsnet-20261122",
-      "name": "2026 NS RUN 南山人壽半程馬拉松",
-      "date": "2026-11-22",
-      "city": "臺北市",
-      "venue": "總統府前廣場",
-      "url": "http://www.nanshanrun.com/",
-      "source": "sportsnet",
-      "regStart": "2026-05-05",
-      "regEnd": "2026-09-14",
-      "note": "報名日期來自新聞報導，未由主辦單位網站確認"
-    },
     {
       "id": "irunner-2026SnoopyRun",
       "name": "2026 Norns x Snoopy Run｜史努比主題路跑（新北場）",
