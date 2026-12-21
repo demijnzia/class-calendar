@@ -1,22 +1,10 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "sources": [
     "https://www.sportsnet.org.tw/schedule.php",
     "https://irunner.biji.co/list"
   ],
   "events": [
-    {
-      "id": "irunner-2026SnoopyRun",
-      "name": "2026 Norns x Snoopy Run｜史努比主題路跑（新北場）",
-      "date": "2026-12-06",
-      "city": "新北市",
-      "venue": "新北市大都會公園（微風運河廣場）",
-      "url": "https://irunner.biji.co/2026SnoopyRun",
-      "source": "irunner",
-      "regStart": "2026-07-17T12:00",
-      "regEnd": "2026-08-23T23:59",
-      "note": "報名頁顯示8/23截止，簡章寫8/16；報名期間為新北／臺中／高雄三場共用"
-    },
     {
       "id": "irunner-tw_runforwildlife2026",
       "name": "2026國家地理雜誌野生動物路跑",
