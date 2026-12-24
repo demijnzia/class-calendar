@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "sources": [
     "https://www.sportsnet.org.tw/schedule.php",
     "https://irunner.biji.co/list"
@@ -135,6 +135,18 @@
       "regEnd": "2026-12-31T23:59"
     },
     {
+      "id": "irunner-2027ShuangxiMarathon",
+      "name": "2027 新北市雙溪馬拉松",
+      "date": "2027-03-28",
+      "city": "新北市",
+      "venue": "新北市立雙溪高中",
+      "url": "https://irunner.biji.co/2027ShuangxiMarathon",
+      "source": "irunner",
+      "regStart": "2026-12-23T18:00",
+      "regEnd": "2027-02-28T23:59",
+      "note": "或額滿為止；早鳥優惠至 2027/1/15"
+    },
+    {
       "id": "sportsnet-20270411",
       "name": "2027 TS WOMEN RUN",
       "date": "2027-04-11",
@@ -142,9 +154,9 @@
       "venue": "總統府 / 大佳河濱公園",
       "url": "https://www.sportsnet.org.tw/online_reg_rule.php?race_no=20270411",
       "source": "sportsnet",
-      "regStart": null,
+      "regStart": "2026-11-10",
       "regEnd": "2027-02-25T17:00",
-      "note": "報名截止 2027/2/25 17:00（路協線上報名頁，已開放報名）；開始日期未確認：經濟日報稱「昨（10）日」開放，推測為 2026/12/10 但月份未註明，主辦網站 womenruntpe.com 無法讀取"
+      "note": "報名 2026/11/10 起（新聞報導，開始時刻未確認）至 2027/2/25 17:00（先前由路協線上報名頁確認）"
     },
     {
       "id": "irunner-2027ONEPIECERUN-TPE",
